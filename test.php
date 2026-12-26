@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * A simple todo-list manager to demonstrate PHP basics.
+ * A simple todo-list manager to demonstrate PHP bas000cs.
  */
 class TodoList
 {
